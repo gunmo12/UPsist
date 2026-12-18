@@ -1,0 +1,9 @@
+fastapi==0.118.0
+httpx==0.28.1
+pydantic==2.11.9
+python-dotenv==1.1.1
+uvicorn[standard]==0.37.0
+numpy==2.2.6
+scipy==1.18.1
+librosa==0.11.0
+firebase-admin==7.8.0

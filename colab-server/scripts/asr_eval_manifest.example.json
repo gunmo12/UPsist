@@ -1,0 +1,61 @@
+{
+  "notes": "실제 WAV 녹음과 정답 전사를 넣어 20~30개 규모로 평가합니다. 실제 음성 파일은 Git에 포함하지 마세요.",
+  "clips": [
+    {
+      "id": "daily_01",
+      "category": "daily_korean",
+      "audio": "../eval_data/daily_01.wav",
+      "reference": "교수님 저 내일까지 못할 것 같은데 하루만 미뤄주시면 안 돼요?",
+      "key_terms": ["교수님", "하루만"]
+    },
+    {
+      "id": "proper_01",
+      "category": "proper_nouns",
+      "audio": "../eval_data/proper_01.wav",
+      "reference": "민수 팀장님께 판교 사무실 일정을 공유했어요.",
+      "key_terms": ["민수", "판교"]
+    },
+    {
+      "id": "english_01",
+      "category": "english_mixed",
+      "audio": "../eval_data/english_01.wav",
+      "reference": "오늘 미팅에서 UPsist AI 기능과 PPT 초안을 같이 확인해요.",
+      "key_terms": ["UPsist", "AI", "PPT"]
+    },
+    {
+      "id": "number_01",
+      "category": "numbers_dates_time",
+      "audio": "../eval_data/number_01.wav",
+      "reference": "10월 3일 오후 3시에 1,000원짜리 커피 사 갈게요.",
+      "key_terms": ["10월", "3일", "3시", "1,000원"]
+    },
+    {
+      "id": "quiet_01",
+      "category": "quiet_voice",
+      "audio": "../eval_data/quiet_01.wav",
+      "reference": "조금 작은 목소리로도 시작과 끝이 빠지지 않는지 확인해 주세요.",
+      "key_terms": []
+    },
+    {
+      "id": "silence_noise_01",
+      "category": "silence_noise",
+      "audio": "../eval_data/silence_noise_01.wav",
+      "reference": "잠시 후에 회의실로 올라갈게요.",
+      "key_terms": ["회의실"]
+    },
+    {
+      "id": "stutter_01",
+      "category": "stutter_filler",
+      "audio": "../eval_data/stutter_01.wav",
+      "reference": "어 그게 저 내일 오전에는 시간이 좀 어려워요.",
+      "key_terms": ["어", "오전"]
+    },
+    {
+      "id": "no_speech_01",
+      "category": "no_speech",
+      "audio": "../eval_data/no_speech_01.wav",
+      "reference": "",
+      "key_terms": []
+    }
+  ]
+}

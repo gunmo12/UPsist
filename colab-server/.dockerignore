@@ -1,0 +1,15 @@
+*
+!Dockerfile
+!requirements.txt
+!app/
+!app/__init__.py
+!app/api_server.py
+!app/audio_pipeline.py
+!app/firebase_security.py
+!app/prosody_analysis.py
+!app/remote_model.py
+!app/schemas.py
+!app/thread_jobs.py
+!app/time_scale.py
+!app/voice.py
+!app/voice_api.py

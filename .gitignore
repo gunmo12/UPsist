@@ -1,0 +1,64 @@
+# dependencies
+/node_modules
+**/node_modules/
+**/.dart_tool/
+**/build/
+**/.flutter-plugins-dependencies
+**/android/local.properties
+**/.idea/
+*.iml
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+
+# production
+/build
+/upsist/
+
+# Python caches
+/.pytest_cache/
+/.ruff_cache/
+**/__pycache__/
+*.pyc
+**/.venv*/
+**/secrets.*.txt
+
+# local environment files and secrets
+.env*
+!.env.example
+
+# logs and editor files
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+gcm-diagnose.log
+.DS_Store
+*.pem
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Private presentation rendering workspace and unrelated nested checkout
+/.ppt-build/
+/upsist-beta/
+# Superseded notebook copy; canonical notebook lives in colab-server/
+/UPsist_Colab_Server.ipynb
+# Local output from the retired Expo app
+/mobile/dist-local-check/
+# Private connection settings injected into demonstration APKs
+/mobile_flutter/.connection.local.json
+# Preserved obsolete server snapshot; never stage or deploy this folder.
+/colab-server/UPsist-Drive-Server__ARCHIVED_NOT_FOR_DEPLOY/
+# Local voice evaluation audio and benchmark reports; never commit real user audio.
+/colab-server/eval_data/
+/colab-server/eval_results/
+/colab-server/eval_manifest*.json
+
+/mobile_flutter/android/app/google-services.json
+**/.env
+**/.env.local
+!**/.env.example
